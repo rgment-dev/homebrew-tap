@@ -1,12 +1,12 @@
 cask "tabear" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2.19.2"
-  sha256 arm:   "e267547ecdbbef0058ff15cad9096313f4b24f31bfb4f6d69128971ff54dd7c7",
-         intel: "9b583ec4982c4a3b0fdbe5532b766cc0da1c6776afd3b5e72f852b21d518d306"
+  version "2.20.0"
+  sha256 arm:   "46a0fa22a73c4314431cf6f839741eae5b1718e24467ace63362414902178f70",
+         intel: "be76202ddc768fd4c4c97b380dab99ce8e224740200351d99150ba4059a715e0"
 
-  url "https://github.com/rgdevment/LinkUnbound/releases/download/v2.19.2/tabear-installer-2.19.2-macos-#{arch}.dmg"
-  name "Tabear"
+  url "https://github.com/rgdevment/LinkUnbound/releases/download/v2.20.0/tabear-installer-2.20.0-macos-#{arch}.dmg"
+  name "TaBear"
   name "LinkUnbound"
   desc "Browser picker that asks which browser opens each link"
   homepage "https://www.tabear.app"
@@ -33,11 +33,11 @@ cask "tabear" do
       ]
 
   caveats <<~EOS
-    tabear was previously called LinkUnbound. Your browsers, rules and settings
+    TaBear was previously called LinkUnbound. Your browsers, rules and settings
     carry over.
     If Applications still shows LinkUnbound.app, replace it with:
       brew reinstall --cask tabear
     The first upgrade from LinkUnbound may hand the default browser back to
-    Safari; set tabear as the default again and later upgrades keep it.
+    Safari; set TaBear as the default again and later upgrades keep it.
   EOS
 end
