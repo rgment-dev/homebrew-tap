@@ -1,11 +1,11 @@
 cask "tisty" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.60.0"
-  sha256 arm:   "970db15a2ee11a72d8c250612b0e951deddce3b99841022a0a8dfc6894c27351",
-         intel: "87f3310099ad2ab8ca423e6bf40edc7947de0e65193c67dcd73b32bef42b1d45"
+  version "1.61.0"
+  sha256 arm:   "174c26b02a682b1c367bad3f04a422127b027432c3ec548f7594ec8d38b452ad",
+         intel: "4c7d2352f30b83fa9f3ccd18ea7ed1753455443429a815aec720f6e321abfa80"
 
-  url "https://github.com/rgdevment/Tisty/releases/download/v#{version}/tisty-installer-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/rgment-dev/Tisty/releases/download/v#{version}/tisty-installer-#{version}-macos-#{arch}.dmg"
   name "Tisty"
   desc "Shared working memory for you and your AI agent, in local Markdown"
   homepage "https://www.tisty.app/"
